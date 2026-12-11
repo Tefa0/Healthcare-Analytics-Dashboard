@@ -82,25 +82,22 @@ An end-to-end healthcare analytics project: raw hospital admissions data was cle
 KPIs: total patients, total doctors, total revenue (**1.42bn**), average billing (**25.54K**).
 Visuals: admission trend by month, billing by insurance provider, medical condition counts, patient gender split.
 
-![Overview](images/overview.png)
-
+![Overview](overview.png)
 ### 2. Patients
 KPIs: average age (51.54), senior 65+ share (30.79%), average LOS (15.51 days), top condition (Arthritis), repeat patients (24.21%), top blood type (A-).
 Visuals: age groups, gender split, most prescribed medications, test results, medication by age group, abnormal results per condition.
 
-![Patients](images/patient.png)
-
+![Patients](patient.png)
 ### 3. Hospitals
 KPIs: number of hospitals, rooms, doctors, average admissions per hospital, average revenue per hospital.
 Visuals: top 5 hospitals by revenue / admissions / patients / rooms, revenue share and patients by season.
 
-![Hospitals](images/Hospital.png)
-
+![Hospitals](Hospital.png)
 ### 4. Finance
 KPIs: total revenue, average monthly revenue (118.13M), average / highest / lowest bill, revenue per day of stay.
 Visuals: revenue by insurance provider, LOS vs billing, YoY revenue %, revenue by medical condition, revenue by admission type, monthly revenue trend.
 
-![Finance](images/Finance.png)
+![Finance](Finance.png)
 
 ---
 
